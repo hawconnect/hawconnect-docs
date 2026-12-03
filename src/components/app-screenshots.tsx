@@ -92,15 +92,23 @@ export function PhoneFrame({
 				className="relative bg-neutral-900 p-[3.2%] shadow-xl ring-1 ring-neutral-600/60"
 				style={{ borderRadius: '17% / 7.8%' }}
 			>
-				<Image
-					src={`/screenshots/ios-${screen}.jpg`}
-					alt={CAPTIONS[lang][screen]}
-					width={600}
-					height={1304}
-					priority={priority}
-					className="block h-auto w-full"
-					style={{ borderRadius: '13.5% / 6.2%' }}
-				/>
+				<div className="relative">
+					<Image
+						src={`/screenshots/ios-${screen}.jpg`}
+						alt={CAPTIONS[lang][screen]}
+						width={600}
+						height={1304}
+						priority={priority}
+						className="block h-auto w-full"
+						style={{ borderRadius: '13.5% / 6.2%' }}
+					/>
+					{/* Dynamic Island: hardware, so simulator screenshots never show it.
+					    Sized like an iPhone 15/16 (126 × 37 pt at 11 pt from the top of a 393 × 852 pt screen). */}
+					<span
+						aria-hidden="true"
+						className="absolute left-1/2 top-[1.3%] h-[4.3%] w-[32%] -translate-x-1/2 rounded-full bg-black"
+					/>
+				</div>
 			</div>
 		</div>
 	)
