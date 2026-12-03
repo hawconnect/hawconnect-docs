@@ -1,5 +1,6 @@
 'use client'
 import {
+	IconActivity,
 	IconBrandGithub,
 	IconBrandInstagram,
 	IconFileText,
@@ -66,6 +67,20 @@ export function Footer() {
 										className="h-4 w-4 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:scale-110"
 									/>
 									{t('footer.sections.links.instagram')}
+								</a>
+							</li>
+							<li>
+								<a
+									href={`${SITE.status}/?lang=${locale}`}
+									target="_blank"
+									rel="noopener noreferrer"
+									className="group text-sm text-muted-foreground hover:text-primary flex items-center gap-2"
+								>
+									<IconActivity
+										stroke={1.75}
+										className="h-4 w-4 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:scale-110"
+									/>
+									{t('footer.sections.links.status')}
 								</a>
 							</li>
 						</ul>
