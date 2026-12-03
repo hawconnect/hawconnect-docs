@@ -16,10 +16,10 @@ import { Button } from '@/components/ui/button'
 import { SITE } from '@/lib/site'
 import { useTranslation } from '@/lib/useTranslations'
 import { GRADIENT } from '@/styles/tokens'
-import { PhoneFrame } from '../app-screenshots'
+import HawConnectLogo from '../icons/logo'
 
 export function HeroSection() {
-	const { t, lang } = useTranslation()
+	const { t } = useTranslation()
 
 	return (
 		<section
@@ -349,9 +349,9 @@ export function HeroSection() {
 									repeat: Infinity,
 									ease: 'easeInOut'
 								}}
-								className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[190px] z-[9999] drop-shadow-2xl"
+								className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-32 h-32 rounded-2xl bg-black/20 backdrop-blur-xs border border-white/5 shadow-xl flex items-center justify-center z-[9999]"
 							>
-								<PhoneFrame screen="home" lang={lang} priority />
+								<HawConnectLogo className="w-20 h-20 rounded-2xl" />
 							</motion.div>
 						</div>
 					</motion.div>
