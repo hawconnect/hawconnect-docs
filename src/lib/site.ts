@@ -8,6 +8,7 @@ export const SITE = {
 	webApp: 'https://app.hawconnect.de',
 	githubOrg,
 	instagram: 'https://www.instagram.com/hawconnect',
+	status: 'https://status.hawconnect.de',
 	repos: {
 		app: `${githubOrg}/hawconnect-app`,
 		backend: `${githubOrg}/hawconnect-backend`,
